@@ -10,7 +10,7 @@ MCP documentation: https://aisocialsignals.com/dev/mcp
 
 The server uses Streamable HTTP at the path `/mcp`. It is read-only and needs no key. There is no stdio product and no server-sent events.
 
-See https://aisocialsignals.com/dev/mcp for the client configuration.
+Server URL: https://mcp.aisocialsignals.com/mcp
 
 ## Tools
 
